@@ -1,5 +1,5 @@
 # Patch Editor
-![Patch Editor](https://halo.click/Q8ePMV)
+![Patch Editor](https://halo.click/aGmVzL)
 ## Contributing Patches
 If you've found a useful patch you'd like to contribute back to the community, please send a [Pull Request](https://github.com/dark-c0de/DarkLoader/pulls). Please make sure that your patch works for as many versions of Halo Online as possible, we will also test your patch before merging it into the official release. If you're creating a pull request, please be sure to include a screenshot and a in-dept explanation of what your patch does.
 
@@ -33,9 +33,9 @@ Sometimes when making a pattern you can't get a perfect pattern right on the add
 You can test if your pattern returns any results by hitting the "Test" button. If the pattern finds anything, it will show up in the "Pattern Test Results" listbox. You can click on any results to bring up a Memory Viewer.
 
 ### Patch
-![Patch](https://halo.click/CnlIU4)
+![Patch](https://halo.click/m5jTZn)
 
-This area is what you want the pattern scanner to patch back into the memory. If the patch needs to run on startup, click the "Run On Startup" checkbox. Patches like changing the title of the game window are required to run on startup, before the game window is created. 
+This area is what you want the pattern scanner to patch back into the memory. If the patch needs to run on startup, click the "Run On Startup" checkbox. If the patch needs to be ran before execution, check the "Patch EXE Before Startup" Patches like changing the game to english are required to run before execution.
 
 The "Replace All Results" will search for every pattern that matches the Pattern Scan Bytes and replace them with the "Bytes to patch." If you want to only patch the first address the scanner finds, don't check "Replace All Results." You can test out if a patch works by hitting "Test Patch." You'll need to first run a Patter Scan, and select a result from the Pattern Test Results.
 
